@@ -11,12 +11,20 @@
 
 ## アプリを開く
 
+### 👉 **[ブラウザでアプリを開く](https://kdt26aie40004-crypto.github.io/application/)**
+
+https://kdt26aie40004-crypto.github.io/application/
+
+インストール不要。スマホでも PC でもそのまま使えます（GitHub Pages で公開しています）。
+
 | | リンク |
 |---|---|
-| 🌄 **アプリ（claude.ai 版）** | **https://claude.ai/artifact/8m4NtD5wR67e16pJ9Ardfi** |
+| 🌄 **アプリ（ブラウザ版）** | **https://kdt26aie40004-crypto.github.io/application/** |
+| 🤖 claude.ai 版（AI 機能つき） | https://claude.ai/artifact/8m4NtD5wR67e16pJ9Ardfi ※共有された人のみ |
 | 💻 ローカルで開く | 下の「[ローカルで動かす](#ローカルで動かす)」を参照 |
 
-※ claude.ai 版は非公開です。共有した人だけが開けます。
+> [!IMPORTANT]
+> **AI絶景コンシェルジュ**と AI による並べ替えは claude.ai 版でしか動きません。ブラウザ版・ローカル版では、AI を使わない表示に自動で切り替わります。
 
 ## 主な機能
 
@@ -67,8 +75,7 @@ python -m http.server 8000
 
 ブラウザで http://localhost:8000 を開きます（`index.html` をダブルクリックして開いても動きます）。
 
-> [!IMPORTANT]
-> **AI絶景コンシェルジュ**と AI による並べ替えは claude.ai 上でしか動きません。ローカルで開いた場合は、AI を使わない表示に自動で切り替わります。
+`main` ブランチに push すると、数分でブラウザ版（GitHub Pages）にも反映されます。
 
 ## ファイル構成
 
